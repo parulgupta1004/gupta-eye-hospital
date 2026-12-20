@@ -22,6 +22,8 @@ Publish the generated `dist/` directory to a static host. In a hosting dashboard
 
 Set the hosting build environment variable `SITE_URL` to the public homepage URL, including any path where the site is hosted. Vite uses it to generate the canonical link, social preview URL and image, `sitemap.xml`, and `robots.txt`. For a site deployed under a subdirectory, serve or merge the generated `robots.txt` at the domain root. The default local build works without `SITE_URL`.
 
+The GitHub Pages workflow deploys pushes to `main` after Pages is enabled. In the repository’s Pages settings, select **GitHub Actions** as the source. The workflow sets `SITE_URL` from the Pages configuration. For the first deployment, run **Deploy website to GitHub Pages** from the Actions tab or push to `main`.
+
 ## Updating the site
 
 Edit `index.html` to update services, contact details, empanelments, conferences and media coverage. The booking buttons dial the hospital’s published number. Confirm current consultation hours, phone number and scheme participation with the hospital before publishing. For each video in Media Coverage, use the same video ID in its embed and its direct YouTube link.
