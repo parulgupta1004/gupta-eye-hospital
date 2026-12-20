@@ -43,4 +43,3 @@ Edit `index.html` to update services, contact details, empanelments, conferences
 - [AIOS Scientific Committee Symposium, Haryana](https://aios-scientificcommittee.org/wp-content/uploads/2026/04/AIOS-Scientific-Committee-Symposiums-%40-State-Societies.pdf#page=19) for the symposium listing. The OPHTHAFEST programme identifies Dr. Varun Gupta as a panelist.
 - [OPHTHAFEST 2025 programme](https://haryanaophthalmologicalsociety.com/assets/img/conferences/OPHTHAFEST2025_Program.pdf) for Dr. Varun Gupta’s listing as the speaker for the Dr. N. K. Taneja Oration.
 - [COS EYECON 2019](https://chdoph.com/32nd-annual-conference/) for Dr. Varun Gupta’s listing on the Live Surgery Committee.
-- DM Sans is distributed under the [SIL Open Font License](public/licenses/dm-sans.txt).
