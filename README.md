@@ -33,7 +33,8 @@ Edit `index.html` to update services, contact details, empanelments, conferences
 - [CGHS Hospitals directory](https://cghshospitals.com/facility/gupta-eye-hospital-886) for the published telephone number, postcode, map listing and CGHS directory entry.
 - [CoverTiger](https://www.covertiger.com/hospitals/gupta-eye-hospital-panchkula) for the street address and cashless insurer directory.
 - [Gupta Eye Hospital introduction video](https://www.youtube.com/watch?v=a1TFNlIIWWo&t=4s) for the hospital exterior still on the homepage.
-- [Gupta Eye Hospital on YouTube](https://www.youtube.com/@guptaeyehospital6024) for the hospital introduction and cataract symptoms videos.
+- [Gupta Eye Hospital end card](https://www.youtube.com/watch?v=a1TFNlIIWWo&t=105s) for the brand mark used in the header, footer, and favicon.
+- [Gupta Eye Hospital on YouTube](https://www.youtube.com/@guptaeyehospital6024) for Dr. Varun Gupta’s portrait, the hospital introduction, and the cataract symptoms video.
 - [AIOC 2026 scientific programme](https://abs.aios-scientificcommittee.org/view/14/aioc26/GP/36) for Dr. Varun Gupta’s listing as a session chairperson.
 - [OPHTHAFEST 2026 programme](https://haryanaophthalmologicalsociety.com/assets/img/conferences/OPHTHAFEST2026_Program.pdf) for Dr. Varun Gupta’s session roles.
 - [AIOS Scientific Committee Symposium, Haryana](https://aios-scientificcommittee.org/wp-content/uploads/2026/04/AIOS-Scientific-Committee-Symposiums-%40-State-Societies.pdf#page=19) for the symposium listing. The OPHTHAFEST programme identifies Dr. Varun Gupta as a panelist.

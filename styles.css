@@ -267,12 +267,32 @@ img { display: block; max-width: 100%; }
 
 .service-card p { margin-top: 8px; color: var(--muted); }
 
-.about-grid, .info-grid, .contact-grid, .video-grid {
+.info-grid, .contact-grid, .video-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(28px, 6vw, 86px);
 }
 
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(180px, 250px) minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  grid-template-areas: "portrait heading" "portrait copy";
+  gap: 16px clamp(32px, 6vw, 76px);
+}
+
+.about-heading { grid-area: heading; }
+
+.about-portrait {
+  grid-area: portrait;
+  align-self: center;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: var(--mist);
+}
+
+.about-copy { grid-area: copy; max-width: 65ch; }
 .about h2 { margin-top: 8px; }
 
 .credential {
@@ -455,7 +475,14 @@ img { display: block; max-width: 100%; }
   .service-card { padding-top: 16px; }
   .service-card h3 { margin-top: 10px; }
 
-  .about-grid, .info-grid { gap: 17px; }
+  .about-grid {
+    grid-template-rows: auto;
+    grid-template-areas: "heading" "portrait" "copy";
+    gap: 17px;
+  }
+
+  .about-portrait { max-width: 220px; }
+  .info-grid { gap: 17px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
