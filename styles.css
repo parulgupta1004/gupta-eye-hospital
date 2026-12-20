@@ -309,7 +309,7 @@ img { display: block; max-width: 100%; }
   padding-block: clamp(32px, 5vw, 58px);
 }
 
-.info-card h2, .conference-inner > h3, .media h2 {
+.info-card h2, .about-subsection-inner > h3, .media h2 {
   font-size: clamp(1.65rem, 3.3vw, 2.2rem);
   letter-spacing: -.04em;
 }
@@ -375,18 +375,18 @@ img { display: block; max-width: 100%; }
 
 .video-card .text-link { margin-top: 7px; }
 
-.conferences {
+.about-subsection {
   margin-top: clamp(28px, 5vw, 52px);
   scroll-margin-top: 16px;
 }
 
-.conference-inner { padding-top: clamp(24px, 4vw, 36px); border-top: 1px solid var(--line); }
-.conference-list { margin-top: 22px; }
-.conference-entry { padding-block: 17px; border-top: 1px solid var(--line); }
-.conference-entry:last-child { padding-bottom: 0; }
+.about-subsection-inner { padding-top: clamp(24px, 4vw, 36px); border-top: 1px solid var(--line); }
+.about-entry-list { margin-top: 22px; }
+.about-entry { padding-block: 17px; border-top: 1px solid var(--line); }
+.about-entry:last-child { padding-bottom: 0; }
 
-.conference-entry .text-link { font-size: 1.08rem; }
-.conference-entry p { margin-top: 5px; color: var(--muted); }
+.about-entry .text-link { font-size: 1.08rem; }
+.about-entry p { margin-top: 5px; color: var(--muted); }
 
 .contact-grid {
   align-items: start;

@@ -26,12 +26,13 @@ The GitHub Pages workflow deploys pushes to `main` after Pages is enabled. In th
 
 ## Updating the site
 
-Edit `index.html` to update services, contact details, empanelments, conferences and media coverage. The booking buttons dial the hospital’s published number. Confirm current consultation hours, phone number and scheme participation with the hospital before publishing. For each video in Media Coverage, use the same video ID in its embed and its direct YouTube link.
+Edit `index.html` to update services, contact details, empanelments, conferences, publications and media coverage. The booking buttons dial the hospital’s published number. Confirm current consultation hours, phone number and scheme participation with the hospital before publishing. For each video in Media Coverage, use the same video ID in its embed and its direct YouTube link.
 
 ## Sources
 
 - [Hospital profile](https://www.linkedin.com/company/gupta-eye-hospital-panchkula-chandigarh) for the founder, qualifications, establishment date and services.
 - [Haryana Ophthalmological Society office bearers](https://haryanaophthalmologicalsociety.com/office-bearers.php) for Dr. Varun Gupta’s presidency.
+- [President’s Message – AI – from promise to practice](https://www.ovid.com/jnls/hjop/fulltext/10.4103/hjoo.hjoo_52_26~presidents-message-ai-from-promise-to-practice) by Dr. Varun Gupta in the Haryana Journal of Ophthalmology.
 - [CGHS Hospitals directory](https://cghshospitals.com/facility/gupta-eye-hospital-886) for the published telephone number, postcode, map listing and CGHS directory entry.
 - [CoverTiger](https://www.covertiger.com/hospitals/gupta-eye-hospital-panchkula) for the street address and cashless insurer directory.
 - [Gupta Eye Hospital introduction video](https://www.youtube.com/watch?v=a1TFNlIIWWo&t=4s) for the hospital exterior still on the homepage.
