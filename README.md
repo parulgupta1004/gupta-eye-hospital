@@ -26,7 +26,7 @@ The GitHub Pages workflow deploys pushes to `main` after Pages is enabled. In th
 
 ## Updating the site
 
-Edit `index.html` to update services, contact details, empanelments, conferences, publications and media coverage. The booking buttons dial the hospital’s published number. Confirm current consultation hours, phone number and scheme participation with the hospital before publishing. For each video in Media Coverage, use the same video ID in its embed and its direct YouTube link.
+Edit `index.html` to update services, contact details, empanelments, conferences, publications and videos. The booking buttons dial the hospital’s published number. Confirm current consultation hours, phone number and scheme participation with the hospital before publishing. For each video in the Videos section, use the same video ID in its embed and its direct YouTube link.
 
 ## Sources
 
