@@ -259,6 +259,31 @@ img { display: block; max-width: 100%; }
 
 .service-card p { margin-top: 8px; color: var(--muted); }
 
+.service-details { margin-top: clamp(28px, 4vw, 48px); }
+
+.service-details h3 {
+  font-size: clamp(1.3rem, 2.2vw, 1.65rem);
+  letter-spacing: -.025em;
+}
+
+.service-list {
+  display: grid;
+  column-gap: clamp(24px, 4vw, 54px);
+  margin: 15px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.speciality-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.equipment-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+.service-list li {
+  padding-block: 10px;
+  border-top: 1px solid var(--line);
+}
+
+.speciality-list li { font-weight: 600; }
+
 .contact-grid, .video-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -495,7 +520,7 @@ img { display: block; max-width: 100%; }
   .site-nav a { padding-inline: 4px; }
   .site-nav a + a { border-top: 1px solid var(--line); }
 
-  .hero-inner, .card-grid, .about-grid, .contact-grid, .video-grid {
+  .hero-inner, .card-grid, .service-list, .about-grid, .contact-grid, .video-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 
