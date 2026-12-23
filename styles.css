@@ -151,6 +151,11 @@ img { display: block; max-width: 100%; }
 
 .button-primary { background: var(--sage); color: #fff; }
 .button-primary:hover { background: var(--sage-dark); }
+.button-secondary {
+  border: 1px solid var(--sage);
+  color: var(--sage-dark);
+}
+.button-secondary:hover { background: var(--mist); }
 .text-link { color: var(--sage-dark); }
 .text-link:hover { text-decoration: underline; }
 
@@ -159,15 +164,15 @@ img { display: block; max-width: 100%; }
   white-space: nowrap;
 }
 
+.mobile-booking { display: none; }
+
 .button-group {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 12px 22px;
+  gap: 10px 12px;
   margin-top: 27px;
 }
-
-.button-group .text-link { min-height: 44px; }
 
 .hero-inner {
   display: grid;
@@ -214,6 +219,21 @@ img { display: block; max-width: 100%; }
   font-size: clamp(1.05rem, 1.5vw, 1.2rem);
 }
 
+.hero-visit {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 6px 16px;
+  margin: 22px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-size: .9rem;
+  line-height: 1.5;
+}
+
+.hero-visit dt { font-weight: 700; }
+.hero-visit dd { margin: 0; color: var(--muted); }
+.hero-visit a { color: var(--sage-dark); }
+
 .hero-visual img {
   width: 100%;
   height: auto;
@@ -236,7 +256,7 @@ img { display: block; max-width: 100%; }
 
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(16px, 4vw, 54px);
   margin-top: 32px;
 }
@@ -282,7 +302,7 @@ img { display: block; max-width: 100%; }
   border-top: 1px solid var(--line);
 }
 
-.speciality-list li { font-weight: 600; }
+.speciality-list p { margin-top: 4px; color: var(--muted); }
 
 .contact-grid, .video-grid {
   display: grid;
@@ -320,15 +340,35 @@ img { display: block; max-width: 100%; }
 
 .about-copy p, .section-heading > p { color: var(--muted); }
 .about-copy p + p { margin-top: 12px; }
+.about-publications { min-height: 44px; margin-top: 8px; }
 
+.conferences {
+  margin-top: clamp(28px, 5vw, 52px);
+  padding-top: clamp(24px, 4vw, 36px);
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 16px;
+}
+
+.facilities-inner,
 .empanelments-inner {
-  border-block: 1px solid var(--line);
   padding-block: clamp(32px, 5vw, 58px);
 }
 
-.empanelments-heading h2, .about-subsection-inner > h3, .media h2 {
+.facilities-inner { border-top: 1px solid var(--line); }
+.empanelments-inner { border-block: 1px solid var(--line); }
+
+.facilities-inner h2, .empanelments-heading h2, .conferences > h3, .media h2 {
   font-size: clamp(1.65rem, 3.3vw, 2.2rem);
   letter-spacing: -.04em;
+}
+
+.facilities-inner details { margin-top: 8px; }
+.facilities-inner summary {
+  width: fit-content;
+  padding-block: 10px;
+  color: var(--sage-dark);
+  cursor: pointer;
+  font-weight: 700;
 }
 
 .empanelments-heading {
@@ -432,12 +472,6 @@ img { display: block; max-width: 100%; }
 
 .video-card .text-link { margin-top: 7px; }
 
-.about-subsection {
-  margin-top: clamp(28px, 5vw, 52px);
-  scroll-margin-top: 16px;
-}
-
-.about-subsection-inner { padding-top: clamp(24px, 4vw, 36px); border-top: 1px solid var(--line); }
 .about-entry-list { margin-top: 22px; }
 .about-entry { padding-block: 17px; border-top: 1px solid var(--line); }
 .about-entry:last-child { padding-bottom: 0; }
@@ -487,8 +521,28 @@ img { display: block; max-width: 100%; }
 .footer-inner { padding-block: 22px; }
 
 @media (max-width: 1020px) {
+  :root {
+    --mobile-booking-space: calc(68px + env(safe-area-inset-bottom));
+    scroll-padding-bottom: var(--mobile-booking-space);
+  }
+
+  body { padding-bottom: var(--mobile-booking-space); }
+
   .header-inner { gap: 0; min-height: 70px; }
   .header-call { display: none; }
+
+  .mobile-booking {
+    position: fixed;
+    z-index: 2;
+    inset: auto 0 0;
+    display: flex;
+    justify-content: center;
+    padding: 9px var(--gutter) calc(10px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--line);
+    background: #fff;
+  }
+
+  .mobile-booking .button { width: min(100%, 340px); }
 
   .menu-toggle {
     display: grid;
@@ -528,8 +582,8 @@ img { display: block; max-width: 100%; }
     grid-template-columns: minmax(0, 1fr);
   }
 
+  .hero-inner { padding-top: 28px; }
   .hero h1 { font-size: clamp(2.1rem, 9vw, 4rem); }
-  .button-group { column-gap: 16px; }
   .button-group .button { padding-inline: 13px; }
 
   .card-grid { margin-top: 22px; }
