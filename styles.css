@@ -1,12 +1,12 @@
 :root {
   color-scheme: light;
-  --ink: #14233b;
-  --muted: #4e5d72;
-  --blue: #214dc3;
-  --blue-dark: #183c9a;
-  --line: #dce4ef;
-  --mist: #f6f8fc;
-  --tint: #edf3ff;
+  --ink: #263025;
+  --muted: #4e5b4c;
+  --sage: #596d50;
+  --sage-dark: #41543b;
+  --line: #d6e0d0;
+  --mist: #f3f6ef;
+  --tint: #e8efe2;
   --container: 1160px;
   --gutter: clamp(20px, 5vw, 64px);
   --section-space: clamp(48px, 7vw, 88px);
@@ -34,7 +34,7 @@ a {
 button { font: inherit; }
 
 :focus-visible {
-  outline: 2px solid var(--blue);
+  outline: 2px solid var(--sage);
   outline-offset: 5px;
 }
 
@@ -76,7 +76,7 @@ img { display: block; max-width: 100%; }
   padding: 10px 18px;
   border-radius: 6px;
   background: #fff;
-  color: var(--blue-dark);
+  color: var(--sage-dark);
 }
 
 .skip-link:focus { transform: translateY(0); }
@@ -127,7 +127,7 @@ img { display: block; max-width: 100%; }
 }
 
 .site-nav a { text-decoration: none; white-space: nowrap; }
-.site-nav a:hover { color: var(--blue); }
+.site-nav a:hover { color: var(--sage); }
 
 .menu-toggle { display: none; }
 
@@ -149,9 +149,9 @@ img { display: block; max-width: 100%; }
   transition: background-color .18s;
 }
 
-.button-primary { background: var(--blue); color: #fff; }
-.button-primary:hover { background: var(--blue-dark); }
-.text-link { color: var(--blue-dark); }
+.button-primary { background: var(--sage); color: #fff; }
+.button-primary:hover { background: var(--sage-dark); }
+.text-link { color: var(--sage-dark); }
 .text-link:hover { text-decoration: underline; }
 
 .header-call {
@@ -178,7 +178,7 @@ img { display: block; max-width: 100%; }
 }
 
 .eyebrow {
-  color: var(--blue-dark);
+  color: var(--sage-dark);
   font-size: .76rem;
   font-weight: 700;
   line-height: 1.4;
@@ -204,7 +204,7 @@ img { display: block; max-width: 100%; }
 
 .hero h1 span {
   display: block;
-  color: var(--blue);
+  color: var(--sage);
 }
 
 .hero-description {
@@ -247,7 +247,7 @@ img { display: block; max-width: 100%; }
 }
 
 .service-icon {
-  color: var(--blue);
+  color: var(--sage);
   font-size: 1.45rem;
 }
 
@@ -314,7 +314,7 @@ img { display: block; max-width: 100%; }
 
 .credential {
   margin-top: 12px;
-  color: var(--blue-dark);
+  color: var(--sage-dark);
   font-weight: 600;
 }
 
@@ -348,7 +348,7 @@ img { display: block; max-width: 100%; }
 
 .empanelments-directory {
   border: 1px solid var(--line);
-  color: var(--blue-dark);
+  color: var(--sage-dark);
   background: var(--mist);
 }
 
@@ -473,10 +473,10 @@ img { display: block; max-width: 100%; }
   border-top: 1px solid var(--line);
 }
 
-.contact-item > .icon { margin-top: 4px; color: var(--blue); }
+.contact-item > .icon { margin-top: 4px; color: var(--sage); }
 .contact-item strong { display: block; margin-bottom: 3px; font-size: .93rem; }
 .contact-item p { color: var(--muted); }
-.contact-item a { color: var(--blue-dark); font-weight: 700; }
+.contact-item a { color: var(--sage-dark); font-weight: 700; }
 .contact-item .address-note { margin-top: 3px; font-size: .85rem; }
 
 .clinic-hours { margin: 0; }
