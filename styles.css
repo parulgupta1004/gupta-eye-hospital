@@ -459,7 +459,7 @@ img { display: block; max-width: 100%; }
 
 .contact .button { margin-top: 22px; }
 
-.contact-details { font-style: normal; }
+.contact-details address { font-style: normal; }
 
 .contact-item {
   display: flex;
@@ -478,6 +478,10 @@ img { display: block; max-width: 100%; }
 .contact-item p { color: var(--muted); }
 .contact-item a { color: var(--blue-dark); font-weight: 700; }
 .contact-item .address-note { margin-top: 3px; font-size: .85rem; }
+
+.clinic-hours { margin: 0; }
+.clinic-hours dt { margin-top: 8px; font-weight: 600; }
+.clinic-hours dd { margin: 0; color: var(--muted); }
 
 .site-footer { border-top: 1px solid var(--line); }
 .footer-inner { padding-block: 22px; }
